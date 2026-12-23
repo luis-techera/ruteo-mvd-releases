@@ -9,5 +9,7 @@ La app los busca sola (Ajustes > Actualizaciones). El código de la app no está
   [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/). El APK trae bases de datos
   derivadas de OSM (índice de direcciones y forma de las calles, en `assets/` dentro del APK), que se ofrecen bajo
   la misma licencia ODbL.
+- Comercios y otros lugares del buscador: también [Overture Maps Foundation](https://overturemaps.org), bajo
+  [CDLA-Permissive-2.0](https://cdla.dev/permissive-2-0/) y CC0. El texto de la licencia va dentro de la app.
 - Motor de ruteo en el teléfono: [BRouter](https://github.com/abrensch/brouter), licencia MIT.
 - Tipografía Inter, SIL Open Font License 1.1.
