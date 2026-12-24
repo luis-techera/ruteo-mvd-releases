@@ -1,14 +1,18 @@
 # Política de privacidad de ViaLibre
 
-Vigente desde el 23 de diciembre de 2026.
+Vigente desde el 24 de diciembre de 2026.
 
-ViaLibre es una app de rutas para monopatín y bici en Montevideo. No tiene servidores propios, publicidad ni
+ViaLibre es una app de rutas para monopatín y bici en Uruguay. No tiene servidores propios, publicidad ni
 estadísticas de uso. Quien la desarrolla no recibe tus datos.
 
 ## Qué queda en tu teléfono
 
 Tus lugares guardados (también Casa y Trabajo), búsquedas recientes, viajes, calles que marcaste cortadas y ajustes.
-La ubicación se usa para mostrarte en el mapa y guiarte. Las rutas se calculan en el teléfono.
+Si la app falla, anota el error en el teléfono; sale de ahí solo si lo compartís desde Ajustes. La copia automática de
+Android en la nube está desactivada para esta app.
+
+La ubicación se usa para mostrarte en el mapa y guiarte; mientras te guía sigue activa con la pantalla apagada, y
+Android lo muestra con una notificación. Las rutas se calculan en el teléfono.
 
 ## Si entrás con Google (opcional)
 
@@ -24,7 +28,7 @@ incluidos los requisitos de uso limitado.
 
 ## Cómo borrar tus datos
 
-- **La copia de Drive:** en la app, Perfil > menú de la cuenta > «Borrar el respaldo de Drive».
+- **La copia de Drive:** en la app, Cuenta > menú de la cuenta > «Borrar el respaldo de Drive».
 - **El permiso:** en https://myaccount.google.com/connections, quitá ViaLibre.
 - **Lo del teléfono:** desinstalá la app o borrá sus datos desde los ajustes de Android.
 
@@ -33,8 +37,9 @@ incluidos los requisitos de uso limitado.
 Como cualquier conexión a internet, estos servicios ven tu dirección IP:
 
 - OpenFreeMap, o OpenStreetMap si elegís el mapa clásico: las imágenes del mapa de la zona que mirás.
-- brouter.de: la descarga del mapa de rutas.
-- GitHub: la búsqueda y descarga de versiones nuevas.
+- brouter.de: la descarga del mapa de rutas, solo en la versión que se baja de GitHub. La de Google Play lo trae adentro.
+- GitHub: la búsqueda y descarga de versiones nuevas, solo en la versión que se baja de ahí. La de Google Play se
+  actualiza por Play.
 - Google: solo si iniciás sesión.
 
 ## Contacto
