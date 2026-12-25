@@ -36,10 +36,11 @@ incluidos los requisitos de uso limitado.
 
 Como cualquier conexión a internet, estos servicios ven tu dirección IP:
 
-- OpenFreeMap, o OpenStreetMap si elegís el mapa clásico: las imágenes del mapa de la zona que mirás.
+- OpenFreeMap, o OpenStreetMap si elegís el mapa clásico: las imágenes del mapa de la zona que mirás y, al calcular una
+  ruta, las del camino, para que lo veas aunque te quedes sin señal.
 - brouter.de: la descarga del mapa de rutas, solo en la versión que se baja de GitHub. La de Google Play lo trae adentro.
 - GitHub: la búsqueda y descarga de versiones nuevas, solo en la versión que se baja de ahí. La de Google Play se
-  actualiza por Play.
+  actualiza por Play. En las dos, también la descarga del mapa de todo Uruguay, si elegís «Usar sin internet».
 - Google: solo si iniciás sesión.
 
 ## Contacto
