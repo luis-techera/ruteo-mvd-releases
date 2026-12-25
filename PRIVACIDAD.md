@@ -28,7 +28,7 @@ incluidos los requisitos de uso limitado.
 
 ## Cómo borrar tus datos
 
-- **La copia de Drive:** en la app, Cuenta > menú de la cuenta > «Borrar el respaldo de Drive».
+- **La copia de Drive:** en la app, Ajustes > menú de la cuenta > «Borrar el respaldo de Drive».
 - **El permiso:** en https://myaccount.google.com/connections, quitá ViaLibre.
 - **Lo del teléfono:** desinstalá la app o borrá sus datos desde los ajustes de Android.
 
