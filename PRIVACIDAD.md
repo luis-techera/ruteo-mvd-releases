@@ -1,9 +1,9 @@
 # Política de privacidad de AndoTranqui
 
-Vigente desde el 24 de diciembre de 2026.
+Vigente desde el 28 de diciembre de 2026.
 
 AndoTranqui es una app de rutas para monopatín y bici en Uruguay. No tiene servidores propios, publicidad ni
-estadísticas de uso. Quien la desarrolla no recibe tus datos.
+estadísticas de uso. Quien la desarrolla no recibe tus datos, salvo lo que le escribas por correo.
 
 ## Qué queda en tu teléfono
 
@@ -29,7 +29,7 @@ incluidos los requisitos de uso limitado.
 
 ## Cómo borrar tus datos
 
-- **La copia de Drive:** en la app, Ajustes > menú de la cuenta > «Borrar el respaldo de Drive».
+- **La copia de Drive:** en la app, Ajustes > tu cuenta > menú > «Borrar el respaldo de Drive».
 - **El permiso:** en https://myaccount.google.com/connections, quitá el acceso de esta app.
 - **Lo del teléfono:** desinstalá la app o borrá sus datos desde los ajustes de Android.
 
@@ -45,4 +45,6 @@ Como cualquier conexión a internet, estos servicios ven tu dirección IP:
 
 ## Contacto
 
-Escribí en https://github.com/luis-techera/ruteo-mvd-releases/issues. Es un sitio público: no pongas datos personales.
+Escribí a andotranqui.app@gmail.com, o desde la app en Ajustes > «Enviar un comentario». Ese correo sale de tu propia app de correo y
+lleva la versión de AndoTranqui y el modelo del teléfono, que podés borrar antes de enviarlo. Tu dirección y lo que cuentes se usan
+solo para responderte y mejorar la app.
