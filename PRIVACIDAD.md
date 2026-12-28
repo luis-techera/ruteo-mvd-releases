@@ -1,8 +1,8 @@
-# Política de privacidad de VasTranqui
+# Política de privacidad de AndoTranqui
 
 Vigente desde el 24 de diciembre de 2026.
 
-VasTranqui es una app de rutas para monopatín y bici en Uruguay. No tiene servidores propios, publicidad ni
+AndoTranqui es una app de rutas para monopatín y bici en Uruguay. No tiene servidores propios, publicidad ni
 estadísticas de uso. Quien la desarrolla no recibe tus datos.
 
 ## Qué queda en tu teléfono
