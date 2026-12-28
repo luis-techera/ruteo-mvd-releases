@@ -1,6 +1,6 @@
-# ViaLibre (antes Ruteo MVD): actualizaciones
+# AndoTranqui: actualizaciones
 
-Este repositorio tiene los APKs de ViaLibre (antes Ruteo MVD), una app de prueba de rutas en monopatín y bici por Uruguay, y el mapa
+Este repositorio tiene los APKs de AndoTranqui, una app de prueba de rutas en monopatín y bici por Uruguay, y el mapa
 que se baja para usarla sin internet.
 La app los busca sola (Ajustes > Actualizaciones). El código de la app no está acá.
 
