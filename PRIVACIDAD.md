@@ -1,6 +1,6 @@
 # Política de privacidad de AndoTranqui
 
-Vigente desde el 28 de diciembre de 2026.
+Vigente desde el 1 de enero de 2027.
 
 AndoTranqui es una app de rutas para monopatín y bici en Uruguay. No tiene servidores propios, publicidad ni
 estadísticas de uso. Quien la desarrolla no recibe tus datos, salvo lo que le escribas por correo.
@@ -44,6 +44,8 @@ Como cualquier conexión a internet, estos servicios ven tu dirección IP:
 - Google: solo si iniciás sesión.
 
 ## Contacto
+
+**Responsable de los datos:** Luis Techera.
 
 Escribí a andotranqui.app@gmail.com, o desde la app en Ajustes > «Enviar un comentario». Ese correo sale de tu propia app de correo y
 lleva la versión de AndoTranqui y el modelo del teléfono, que podés borrar antes de enviarlo. Tu dirección y lo que cuentes se usan
